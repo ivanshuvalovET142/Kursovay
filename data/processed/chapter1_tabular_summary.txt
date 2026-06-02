@@ -1,0 +1,26 @@
+Глава 1. Первичный анализ табличных данных
+Размерность: (1338, 7)
+Пропуски:
+age         0
+sex         0
+bmi         0
+children    0
+smoker      0
+region      0
+charges     0
+dtype: int64
+Дубликаты: 0
+Выбросы по IQR:
+age: 0 (0.000)
+bmi: 7 (0.005)
+charges: 69 (0.052)
+
+Корреляция с charges:
+charges     1.000000
+smoker      0.832519
+age         0.308032
+children    0.065875
+bmi         0.051661
+region      0.019881
+sex        -0.004133
+Name: charges, dtype: float64

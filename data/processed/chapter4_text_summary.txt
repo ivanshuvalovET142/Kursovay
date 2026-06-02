@@ -1,0 +1,68 @@
+Глава 4. Первичный анализ текстовых данных
+Размерность: (10, 5)
+Пропуски:
+label             0
+text              0
+message_length    0
+word_count        0
+safe_text         0
+dtype: int64
+Дубликаты: 0
+
+Распределение классов:
+label
+ham     5
+spam    5
+Name: count, dtype: int64
+
+Статистика длины сообщений:
+       count  mean       std   min   25%   50%   75%   max
+label                                                     
+ham      5.0  30.0  9.137833  20.0  22.0  30.0  37.0  41.0
+spam     5.0  50.4  7.162402  39.0  49.0  52.0  54.0  58.0
+
+Размеры частей выборки:
+train: (7, 5)
+val: (1, 5)
+test: (2, 5)
+
+
+Самые частые слова:
+
+Класс ham:
+meeting: 2
+call: 1
+later: 1
+moved: 1
+see: 1
+there: 1
+way: 1
+home: 1
+please: 1
+send: 1
+document: 1
+when: 1
+still: 1
+tomorrow: 1
+
+Класс spam:
+now: 3
+claim: 3
+number: 2
+call: 2
+prize: 2
+won: 2
+free: 2
+urgent: 1
+selected: 1
+click: 1
+link: 1
+entry: 1
+weekly: 1
+competition: 1
+text: 1
+win: 1
+congratulations: 1
+cash: 1
+reward: 1
+today: 1

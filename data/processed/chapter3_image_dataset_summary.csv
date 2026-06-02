@@ -1,0 +1,7 @@
+filename,path,width,height,mode,format,label,has_annotation
+demo_1_graffiti.jpg,data/raw/graffiti_images/demo_1_graffiti.jpg,640,768,RGB,.jpg,graffiti,False
+demo_2_no_graffiti.jpg,data/raw/graffiti_images/demo_2_no_graffiti.jpg,1024,480,RGB,.jpg,no_graffiti,False
+demo_3_graffiti.jpg,data/raw/graffiti_images/demo_3_graffiti.jpg,800,768,RGB,.jpg,graffiti,False
+demo_4_graffiti.jpg,data/raw/graffiti_images/demo_4_graffiti.jpg,1024,600,RGB,.jpg,graffiti,False
+demo_5_no_graffiti.jpg,data/raw/graffiti_images/demo_5_no_graffiti.jpg,800,600,RGB,.jpg,no_graffiti,False
+demo_6_graffiti.jpg,data/raw/graffiti_images/demo_6_graffiti.jpg,800,600,RGB,.jpg,graffiti,False
